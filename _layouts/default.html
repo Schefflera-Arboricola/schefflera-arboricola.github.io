@@ -138,9 +138,9 @@ footer { color: var(--soft); font-size: .9rem; padding-top: 56px; padding-bottom
 </main>
 <footer>Made by Aditi Juneja (using Claude). The <a href="https://github.com/Schefflera-Arboricola/Schefflera-Arboricola.github.io">source</a> is on GitHub.</footer>
 <script>
-// Make links written for github.com work here. A link starting with "/" means the top of its own
-// repo (blogs or Stuff), and .md files point at their pages.
-const repo = (location.pathname.match(/^\/(blogs|Stuff)\//) || [""])[0].replace(/\/$/, "");
+// Make links written for github.com work here. A link starting with "/" means the top of the
+// blogs repo, and .md files point at their pages.
+const repo = (location.pathname.match(/^\/(blogs)\//) || [""])[0].replace(/\/$/, "");
 for (const a of document.querySelectorAll("main a[href]")) {
   if (a.origin !== location.origin) continue;
   if (repo && !a.pathname.startsWith(repo + "/")) a.pathname = repo + a.pathname;

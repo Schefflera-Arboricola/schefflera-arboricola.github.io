@@ -1,5 +1,5 @@
-# Website settings. The workflow in .github/workflows puts the blogs and Stuff repos
-# into the blogs/ and Stuff/ folders, and every .md file in them becomes a page.
+# Website settings. The workflow in .github/workflows puts the blogs repo
+# into the blogs/ folder, and every .md file in it becomes a page.
 title: Aditi Juneja
 description: "Aditi Juneja's professional website and blog."
 url: https://schefflera-arboricola.github.io

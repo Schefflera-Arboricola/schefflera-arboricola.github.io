@@ -1,6 +1,7 @@
 # Builds the website and publishes it with GitHub Pages.
 # It runs when something is pushed to this repo, or when you press "Run workflow" in the Actions tab.
-# Each run fetches the latest blogs and Stuff repos into the blogs/ and Stuff/ folders; nothing is copied into this repo.
+# Each run fetches the latest blogs repo into the blogs/ folder; nothing is copied into this repo.
+# Files from the Stuff repo are linked on github.com instead.
 # Actions are pinned to exact commits; the comment after each one is the version it stands for.
 name: Publish the website
 
@@ -29,11 +30,6 @@ jobs:
         with:
           repository: Schefflera-Arboricola/blogs
           path: blogs
-          persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: Schefflera-Arboricola/Stuff
-          path: Stuff
           persist-credentials: false
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1.0.13
