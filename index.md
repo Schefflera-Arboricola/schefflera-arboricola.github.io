@@ -1,0 +1,158 @@
+---
+layout: default
+---
+
+<section class="hero">
+<div>
+
+# Aditi Juneja
+
+<p class="lead">Hi! I like contributing to scientific open-source projects and designing good and fast softwares.</p>
+
+I've worked on building software infrastructures, parallel graph algorithms, API dispatching, benchmarking, profiling and various other general open-source maintainace and community activities. I'm interested in **scientific software development, open-source, lower-level systems, and wherever else my curiosity takes me** :)
+
+<p class="buttons"><a class="primary" href="blogs/CV.pdf">Read my CV</a> <a href="https://github.com/Schefflera-Arboricola">GitHub</a> <a href="https://www.linkedin.com/in/aditi-juneja-940838204">LinkedIn</a></p>
+
+</div>
+<div class="me">
+<img class="avatar" src="profile.jpeg" width="460" height="460" alt="Aditi's profile picture: a symmetric pattern of colourful crossing lines">
+<a href="mailto:aditijuneja7@gmail.com">aditijuneja7@gmail.com</a>
+</div>
+</section>
+
+<h2 id="work">Selected work</h2>
+
+<div class="cards">
+<a href="blogs/sphinx-benchmark/Quansight-OS-Internship-2026/final_report/blog.html"><small>Quansight Labs, 2026</small><strong>sphinx-benchmark</strong><span>A profiler for Sphinx docs builds. It pointed the Astropy community to a theme fix that cut their docs build from 769 to 245 seconds.</span></a>
+<a href="blogs/scikit-image/Dispatching%28NumFOCUS_SDG_2024_R3%29/final_report.html"><small>NumFOCUS SDG grant, 2024-2025</small><strong>scikit-image dispatching</strong><span>An entry-point based API dispatch mechanism, designed with maintainers from scikit-image, cuCIM and other projects.</span></a>
+<a href="blogs/networkx/GSoC24/"><small>Google Summer of Code, 2024</small><strong>nx-parallel</strong><span>Configuration, custom chunking and packaging for the parallel NetworkX backend, including its conda-forge feedstock.</span></a>
+<a href="blogs/networkx/IC%28~Outreachy%29/NetworkX-Internship-Working-on-nx-parallel.html"><small>NetworkX Internship, 2024</small><strong>Parallel graph algorithms</strong><span>15 parallel algorithms for nx-parallel, ASV benchmarks, and a study of how chunking affects speedups.</span></a>
+</div>
+
+<h2 id="writing">Writing</h2>
+
+- Quansight Labs (sphinx-benchmark): [Why are my Sphinx docs builds taking so long?!](https://labs.quansight.org/blog/sphinx-benchmark) 
+- Quansight internship updates: [July](blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/July2026.md), [August](blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/August2026.md), [September](blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/September2026.md)
+- Google summer of code 2024: [final report](blogs/networkx/GSoC24/Aditi_Juneja_GSoC_24_final_report.pdf)
+- Google Summer of Code 2024 blogs, by week: [1–2](blogs/networkx/GSoC24/Week1-2.md), [3–4](blogs/networkx/GSoC24/Week3-4.md), [5–6](blogs/networkx/GSoC24/Week5-6.md), [7–8](blogs/networkx/GSoC24/Week7-8.md), [9–10](blogs/networkx/GSoC24/Week9-10.md), [11–12](blogs/networkx/GSoC24/Week11-12.md), [13–14](blogs/networkx/GSoC24/Week13-14.md), [15–16](blogs/networkx/GSoC24/Week15-16.md)
+- Other Graphs and NetworkX related blogs: [Carving out a path in a garden](https://schefflera-arboricola.github.io/Schefflera-Arboricola/Carving-out-a-path-in-a-garden), [Starting contributing to NetworkX](blogs/networkx/IC%28~Outreachy%29/Starting-Contributing-to-NetworkX.html), [TSP approximation algorithms](blogs/networkx/IC%28~Outreachy%29/TSP-approximation-algorithms.html), [Social Networks summary notes](Stuff/Notes/Social%20networks%20summary(pdf).pdf)
+- [Comics](https://schefflera-arboricola.github.io/Schefflera-Arboricola/comics.html) by me :)
+- Exploratory pieces: [Math-food-play](Stuff/Projects/Math-food-play.pdf), [Multi-pivot quicksort](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Multi-pivot-Quicksort.ipynb), [Holi simulation](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Holi_Simulation.ipynb), [Linear Congruential Generator](Stuff/Notes/LinearCongruentialGenerator.pdf), [Linear Algebra - SVD](Stuff/Projects/LinearAlgebra%20slides.pdf)
+- [DRAFT] Conference Diaries: [EuroSciPy 2025](blogs/conference_diaries/Euroscipy_2025/blog.md), [GSoC Alumni Camp 2026](blogs/conference_diaries/GSoC_Alumni_CAMP_2026/blog.md), [IndiaFOSS 2025](blogs/conference_diaries/IndiaFOSS2025/blog.md), [HSF-India workshop](blogs/conference_diaries/HSF-India-scientific-computing-workshop-Chandigarh-2025/), [PyCon India 2024](blogs/conference_diaries/PyCon_India_2024/blog.md), [PyConf Hyderabad 2025](blogs/conference_diaries/PyConf_Hyderabad_2025/rough_notes.md), [Pint of Science 2026 Notes](blogs/conference_diaries/Pint_of_science_2026/rough_notes.pdf)
+- [International travel checklist for conferences](blogs/conference_diaries/International_travel_checklist.md) and [some more currated resources](https://github.com/Schefflera-Arboricola/Stuff/tree/main/resources)
+
+
+<h2 id="talks">Talks and conference activities</h2>
+
+| | |
+|---|---|
+| IndiaFOSS 2026 Maintainer Summit | Unconference style session on "AI, education and value" |
+| GSoC Alumni CAMP 2026 | Unconference style session on "Being the only one" |
+| PyHEP 2025 | [Accelerating scientific Python code with dispatching: graphs and arrays](blogs/archive/PyHEP_2025-Accelerating_scientific_Python_code_with_dispatching_Graphs_and_Arrays.pdf) |
+| IndiaFOSS 2025 | FOSS in Science dev room - [Lightning talk](blogs/archive/IndiaFOSS_2025_FOSS_in_Science_API_Dispatching.pdf) |
+| EuroSciPy 2025 | [Understanding dispatching approaches in the scientific Python ecosystem](blogs/archive/EuroSciPy2025_Understanding_Dispatching_Approaches_in_the_Scientific_Python_Ecosystem-by_Sebastian_berg_n_Aditi_juneja.pdf), (co-speaker: Sebastian Berg) + **secured Financial Aid** |
+| DISC Unconference 2025 | Diversity and Inclusion in Scientific Computing; Contributed to mentorship guide |
+| PyConf Hyderabad 2025 | [Understanding API dispatching](blogs/archive/Pyconf_Hyderabad_2025_API_Dispatching_Aditi_Juneja.pdf) |
+| PyData Global 2024 | [Understanding API dispatching implemented in NetworkX](blogs/archive/PyDataGlobal2024_talk.pdf) |
+| PythonPune, Dec 2024 | [Invited talk](blogs/archive/PythonPune_December2024_Meetup.pdf) |
+| PyCon India 2024 | [Lightning talk](blogs/archive/PyCon_India_2024_lightening_talk_aditi_juneja.pdf) and NetworkX sprint |
+| EuroSciPy 2024 | [Understanding NetworkX's API Dispatching with a parallel backend](blogs/archive/EuroSciPy2024_talk.pdf) (co-speaker: Erik Welch) + **secured Financial Aid** |
+| SciPy 2024 | [Poster: parallel graph algorithms](blogs/archive/scipy2024_poster.png) |
+
+<h2 id="volunteering">Volunteering</h2>
+
+| | |
+|---|---|
+| Open-source | NetworkX (Maintainer), Scientific Python (dispatching team), sphinx-contrib (sphinx-benchmark), conda-forge (feedstock maintainer) |
+| Mentoring | Google Summer of Code 2025 mentor (NumFOCUS, NetworkX); PyCon US 2025 mentor, helping people with their talk proposals |
+| Reviewing | SciPy proceedings paper reviewer (2025, 2026); PyData Global 2024 proposal reviewer |
+| IndiaFOSS | "FOSS in Science" devroom manager (2025); SciPy India booth co-manager (2026) |
+| Community | Volunteer, on and off, for anything and everything at SciPy India and PyDelhi |
+
+<h2 id="updates">News</h2>
+
+| | |
+|---|---|
+| Nov 2026 | Joined the sphinx-contrib GitHub organization |
+| Oct 2026 | Had an interaction session on open-source with high school students at the [Centre for Learning](https://cfl.in/) |
+| Sep 2026 | Conducted a session at Maintainer summit and SciPy India Booth Co-Manager @ IndiaFOSS 2026|
+| Sep 2026 | Reviewed papers for the SciPy 2026 proceedings |
+| Jul 2026 | Conducted an unconference-style session @ GSoC Alumni CAMP, New Delhi |
+| Jul-Oct 2026 | Interned at Quansight Labs and released [sphinx-benchmark](https://github.com/Schefflera-Arboricola/sphinx-benchmark) |
+
+<details><summary>Earlier updates</summary>
+
+| | |
+|---|---|
+| Oct 2025 | Spoke at PyHEP 2025 |
+| Sep 2025 | Spoke at IndiaFOSS 2025 and managed its "FOSS in Science" devroom |
+| Sep 2025 | Selected for the HSF-India scientific computing workshop at Panjab University |
+| Aug 2025 | Spoke at EuroSciPy 2025, with financial aid from EuroSciPy and NetworkX |
+| Jul 2025 | Helped restart SciPy India and co-organised its first virtual meetup |
+| Jun 2025 | Joined the Scientific Python GitHub organisation |
+| Jun–Jul 2025 | Reviewed papers for the SciPy 2025 proceedings |
+| May–Aug 2025 | Mentored for Google Summer of Code with NumFOCUS (NetworkX) |
+| May 2025 | Spoke at RootConf 2025 |
+| May 2025 | Featured in FOSS United's "Meet the Maintainer" |
+| Mar 2025 | Invited to DISC Unconference 2025 and contributed to its mentorship guide |
+| Feb 2025 | Spoke at PyConf Hyderabad, with financial support from the conference |
+| Dec 2024 | Spoke at PyData Global 2024, and at PythonPune as an invited speaker |
+| Nov 2024 | Awarded a NumFOCUS Small Development Grant for scikit-image |
+| Sep 2024 | Gave a lightning talk and led a sprint at PyCon India 2024 |
+| Aug 2024 | Spoke at EuroSciPy 2024, with financial aid, and joined its maintainer track |
+| Jul 2024 | Presented a poster at SciPy 2024 and spoke at the PyDelhi meetup |
+| Jun 2024 | Became a NetworkX core developer |
+| Jun 2024 | Gave a lightning talk at the PyDelhi meetup |
+| May 2024 | Started Google Summer of Code with NumFOCUS (NetworkX) |
+| Jan 2024 | Started the NetworkX internship |
+| Oct 2023 | Started contributing to NetworkX through Outreachy |
+| 2023 | Selected as a mentee for the codess.cafe open source cohort |
+| 2020 | Selected for the INOI camp for women |
+
+</details>
+
+<div class="corner">
+<svg class="critter" viewBox="0 0 455 258" role="img" aria-label="A brown and a white rabbit asleep beside a potted variegated schefflera plant, with a tiny blue bird and a tiny yellow bird">
+  <defs>
+    <path id="leaflet" class="leaf" d="M0-4C-5-12-10-26-5-37Q0-43 5-37C10-26 5-12 0-4Z"/>
+    <g id="leaflet-a"><use href="#leaflet"/><path class="cream" d="M0-4C-5-12-10-26-5-37Q-3-40 0-40L-1-31-4-27 0-20-2-13Z"/></g>
+    <g id="leaflet-b"><use href="#leaflet"/><path class="cream" d="M1-18L3-26 0-33 1-40Q3-40 5-37C9-28 7-19 4-12Z"/></g>
+    <g id="leaflet-c"><use href="#leaflet"/><path class="cream" d="M-5-19L-2-25-4-33 0-37 3-31 1-24 3-17-1-12Z"/></g>
+    <g id="leaf7"><g transform="scale(1 .82)"><use href="#leaflet-a" transform="rotate(154.3)"/><use href="#leaflet-b" transform="rotate(205.7)"/><use href="#leaflet-c" transform="rotate(102.9)"/><use href="#leaflet-c" transform="rotate(257.1)"/><use href="#leaflet-b" transform="rotate(51.43)"/><use href="#leaflet-a" transform="rotate(308.6)"/><use href="#leaflet-a" transform="rotate(0)"/></g></g>
+    <g id="leaf9"><g transform="scale(1 .82)"><use href="#leaflet-b" transform="rotate(160)"/><use href="#leaflet-c" transform="rotate(200)"/><use href="#leaflet-a" transform="rotate(120)"/><use href="#leaflet-a" transform="rotate(240)"/><use href="#leaflet-c" transform="rotate(80)"/><use href="#leaflet-b" transform="rotate(280)"/><use href="#leaflet-b" transform="rotate(40)"/><use href="#leaflet-c" transform="rotate(320)"/><use href="#leaflet-a" transform="rotate(0)"/></g></g>
+    <g id="rabbit">
+      <circle class="fluff" cx="184" cy="222" r="15"/>
+      <path class="body breathe" d="M46 246C30 196 62 166 108 166C158 166 188 202 181 246Z"/>
+      <path class="haunch" d="M126 240C120 212 138 198 158 203"/>
+      <g>
+        <g class="ear1"><path class="fur" d="M50 196C34 160 34 118 48 112C63 114 70 156 67 194Z"/><path class="inner" d="M52 180C43 158 43 130 49 124C57 130 61 156 60 178Z"/></g>
+        <g class="ear2"><path class="fur" d="M70 194C76 158 98 134 112 138C120 152 104 186 86 204Z"/><path class="inner" d="M80 184C85 164 98 149 107 148C109 158 100 178 88 190Z"/></g>
+        <ellipse class="fur" cx="66" cy="214" rx="39" ry="32"/>
+        <circle class="cheek" cx="41" cy="223" r="6"/><circle class="cheek" cx="91" cy="223" r="6"/>
+        <path class="face" d="M43 211q6 6 12 0M77 211q6 6 12 0"/>
+        <path class="face" d="M66 222v4q-5 5-9 1M66 226q5 5 9 1"/>
+        <path class="nose" d="M61 217q5-3 10 0l-5 6z"/>
+      </g>
+      <ellipse class="fluff" cx="54" cy="243" rx="12" ry="6"/><ellipse class="fluff" cx="80" cy="243" rx="12" ry="6"/>
+    </g>
+    <g id="bird">
+      <path class="legs" d="M-3-6V0M3-6V0"/><path class="tail" d="M8-16L25-21L21-9Z"/>
+      <path class="feathers" d="M-15-19a10 10 0 0 1 19-3Q17-19 14-10Q9-3-1-4Q-15-6-15-19Z"/>
+      <path class="wing" d="M-1-15Q9-19 14-11Q5-5-1-15Z"/><path class="beak" d="M-14-21l-7 3 7 2z"/><circle class="eye" cx="-8" cy="-20" r="1.6"/>
+    </g>
+  </defs>
+  <ellipse cx="225" cy="247" rx="210" ry="9" class="shadow"/>
+  <g transform="translate(130)">
+    <g class="sway">
+      <g class="stems"><path d="M236 190C236 150 232 110 234 72M236 180C226 150 205 132 190 122M236 176C248 146 262 134 278 124"/></g>
+      <g class="leaves"><g><use href="#leaf7" transform="translate(190 123) rotate(-15) scale(.85)"/></g><g><use href="#leaf7" transform="translate(278 125) scale(-.85 .85) rotate(-15)"/></g><g><use href="#leaf9" transform="translate(234 74)"/></g></g>
+    </g>
+    <path class="pot" d="M204 196H268L260 246H212Z"/><rect class="rim" x="199" y="186" width="74" height="15" rx="4"/>
+  </g>
+  <use href="#rabbit" class="brown"/>
+  <use href="#rabbit" class="white" transform="translate(314 49.6) scale(-.8 .8)"/>
+  <use href="#bird" class="blue" transform="translate(142 174)"/>
+  <use href="#bird" class="yellow" transform="translate(390 187) scale(-1 1)"/>
+  <g class="zzz"><text x="178" y="158" font-size="17">z</text><text x="191" y="134" font-size="22">z</text><text x="208" y="106" font-size="28">z</text></g>
+</svg>
+</div>

@@ -1,0 +1,24 @@
+# Website settings. The workflow in .github/workflows puts the blogs and Stuff repos
+# into the blogs/ and Stuff/ folders, and every .md file in them becomes a page.
+title: Aditi Juneja
+description: "Aditi Juneja's professional website and blog."
+url: https://schefflera-arboricola.github.io
+baseurl: ""
+author: Aditi Juneja
+
+markdown: CommonMarkGhPages # renders markdown the same way github.com does
+commonmark:
+  options: [UNSAFE, SMART, FOOTNOTES]
+  extensions: [strikethrough, autolink, table, tasklist]
+
+plugins: [jekyll-seo-tag]
+exclude: [blogs/applications/]
+
+# Titles for pages whose first heading isn't a useful one
+defaults:
+  - scope: { path: blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/July2026.md }
+    values: { title: "Quansight internship updates: July 2026" }
+  - scope: { path: blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/August2026.md }
+    values: { title: "Quansight internship updates: August 2026" }
+  - scope: { path: blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/September2026.md }
+    values: { title: "Quansight internship updates: September 2026" }
