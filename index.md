@@ -11,7 +11,7 @@ layout: default
 
 I've worked on building software infrastructures, parallel graph algorithms, API dispatching, benchmarking, profiling and various other general open-source maintenance and community activities. I'm interested in **scientific software development, open-source, lower-level systems, and wherever else my curiosity takes me** :)
 
-<p class="buttons"><a class="primary" href="blogs/CV.pdf">Read my CV</a> <a href="https://github.com/Schefflera-Arboricola">GitHub</a> <a href="https://www.linkedin.com/in/aditi-juneja-940838204">LinkedIn</a></p>
+<p class="buttons"><a class="primary" href="blogs/CV.pdf">Resume</a> <a href="https://github.com/Schefflera-Arboricola">GitHub</a> <a href="https://www.linkedin.com/in/aditi-juneja-940838204">LinkedIn</a></p>
 
 </div>
 <div class="me">
@@ -33,11 +33,12 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 
 - Quansight Labs (sphinx-benchmark): [Why are my Sphinx docs builds taking so long?!](https://labs.quansight.org/blog/sphinx-benchmark) 
 - Quansight internship updates: [July](blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/July2026.md), [August](blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/August2026.md), [September](blogs/sphinx-benchmark/Quansight-OS-Internship-2026/daily_updates/September2026.md)
+- NumFOCUS Small Development Grant (Round 3, 2024) for scikit-image dispatching: [final report](blogs/scikit-image/Dispatching%28NumFOCUS_SDG_2024_R3%29/final_report.html)
 - Google Summer of Code 2024: [final report](blogs/networkx/GSoC24/Aditi_Juneja_GSoC_24_final_report.pdf)
 - Google Summer of Code 2024 blogs, by week: [1–2](blogs/networkx/GSoC24/Week1-2.md), [3–4](blogs/networkx/GSoC24/Week3-4.md), [5–6](blogs/networkx/GSoC24/Week5-6.md), [7–8](blogs/networkx/GSoC24/Week7-8.md), [9–10](blogs/networkx/GSoC24/Week9-10.md), [11–12](blogs/networkx/GSoC24/Week11-12.md), [13–14](blogs/networkx/GSoC24/Week13-14.md), [15–16](blogs/networkx/GSoC24/Week15-16.md)
 - Other Graphs and NetworkX related blogs: [Carving out a path in a garden](https://schefflera-arboricola.github.io/Schefflera-Arboricola/Carving-out-a-path-in-a-garden), [Starting contributing to NetworkX](blogs/networkx/IC%28~Outreachy%29/Starting-Contributing-to-NetworkX.html), [TSP approximation algorithms](blogs/networkx/IC%28~Outreachy%29/TSP-approximation-algorithms.html), [Social Networks summary notes](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Notes/Social%20networks%20summary(pdf).pdf)
 - [Comics](https://schefflera-arboricola.github.io/Schefflera-Arboricola/comics.html) by me :)
-- Exploratory pieces: [Math-food-play](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Math-food-play.pdf), [Multi-pivot quicksort](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Multi-pivot-Quicksort.ipynb), [Holi simulation](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Holi_Simulation.ipynb), [Linear Congruential Generator](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Notes/LinearCongruentialGenerator.pdf), [Linear Algebra - SVD](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/LinearAlgebra%20slides.pdf)
+- Exploratory pieces: [Math-food-play](https://www.behance.net/gallery/165808129/Math-food-play), [Multi-pivot quicksort](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Multi-pivot-Quicksort.ipynb), [Holi simulation](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Holi_Simulation.ipynb), [Linear Congruential Generator](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Notes/LinearCongruentialGenerator.pdf), [Linear Algebra - SVD](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/LinearAlgebra%20slides.pdf)
 - [DRAFT] Conference Diaries: [EuroSciPy 2025](blogs/conference_diaries/Euroscipy_2025/blog.md), [GSoC Alumni Camp 2026](blogs/conference_diaries/GSoC_Alumni_CAMP_2026/blog.md), [IndiaFOSS 2025](blogs/conference_diaries/IndiaFOSS2025/blog.md), [HSF-India workshop](blogs/conference_diaries/HSF-India-scientific-computing-workshop-Chandigarh-2025/), [PyCon India 2024](blogs/conference_diaries/PyCon_India_2024/blog.md), [PyConf Hyderabad 2025](blogs/conference_diaries/PyConf_Hyderabad_2025/rough_notes.md), [Pint of Science 2026 Notes](blogs/conference_diaries/Pint_of_science_2026/rough_notes.pdf)
 - [International travel checklist for conferences](blogs/conference_diaries/International_travel_checklist.md) and [some more curated resources](https://github.com/Schefflera-Arboricola/Stuff/tree/main/resources)
 
@@ -46,12 +47,13 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 
 | | |
 |---|---|
-| IndiaFOSS 2026 Maintainer Summit | Unconference-style session on "AI, education and value" |
-| GSoC Alumni CAMP 2026 | Unconference-style session on "Being the only one" |
+| IndiaFOSS 2026 Maintainer Summit | Unconference-style session on "Education, "value" and policy in the age of AI" |
+| GSoC Alumni CAMP 2026 | Unconference-style session on "Being the only one" (A safe space for folks from URGs to share and connect) ([blog](blogs/conference_diaries/GSoC_Alumni_CAMP_2026/blog.md))|
 | PyHEP 2025 | [Accelerating scientific Python code with dispatching: graphs and arrays](blogs/archive/PyHEP_2025-Accelerating_scientific_Python_code_with_dispatching_Graphs_and_Arrays.pdf) |
-| IndiaFOSS 2025 | FOSS in Science devroom - [Lightning talk](blogs/archive/IndiaFOSS_2025_FOSS_in_Science_API_Dispatching.pdf) |
+| IndiaFOSS 2025 | [FOSS in Science devroom](https://fossunited.org/indiafoss/2025/devrooms/science) - [Lightning talk](blogs/archive/IndiaFOSS_2025_FOSS_in_Science_API_Dispatching.pdf) |
 | EuroSciPy 2025 | [Understanding dispatching approaches in the scientific Python ecosystem](blogs/archive/EuroSciPy2025_Understanding_Dispatching_Approaches_in_the_Scientific_Python_Ecosystem-by_Sebastian_berg_n_Aditi_juneja.pdf) (co-speaker: Sebastian Berg) + **secured Financial Aid** |
-| DISC Unconference 2025 | Selected for the Diversity and Inclusion in Scientific Computing (DISC) Unconference; contributed to its mentorship guide |
+| RootConf 2025 | [Lightning talk](blogs/archive/RootConf_2025_API_Dispatching_Aditi_Juneja.pdf ) |
+| DISC Unconference 2025 | Selected for the [Diversity and Inclusion in Scientific Computing (DISC) Unconference](https://numfocus.github.io/disc-unconference-2025/docs/about); contributed towards "[Creating an Open Mentorship Initiative](https://numfocus.github.io/disc-unconference-2025-projects/en/creating_an_open_mentorship_initiative.html)" project |
 | PyConf Hyderabad 2025 | [Understanding API dispatching](blogs/archive/Pyconf_Hyderabad_2025_API_Dispatching_Aditi_Juneja.pdf) |
 | PyData Global 2024 | [Understanding API dispatching implemented in NetworkX](blogs/archive/PyDataGlobal2024_talk.pdf) |
 | PythonPune, Dec 2024 | [Invited talk](blogs/archive/PythonPune_December2024_Meetup.pdf) |
@@ -63,20 +65,20 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 
 | | |
 |---|---|
-| Open-source | NetworkX (Maintainer), Scientific Python (dispatching team), sphinx-contrib (sphinx-benchmark), conda-forge (feedstock maintainer) |
-| Mentoring | Google Summer of Code 2025 mentor (NumFOCUS, NetworkX); PyCon US 2025 mentor, helping people with their talk proposals |
-| Reviewing | SciPy proceedings paper reviewer (2025, 2026); PyData Global 2024 proposal reviewer |
-| IndiaFOSS | "FOSS in Science" devroom manager (2025); SciPy India booth co-manager (2026) |
+| Open-source | [NetworkX](https://github.com/networkx/networkx) (Maintainer), [Scientific Python](https://github.com/scientific-python) (dispatching team), [sphinx-contrib](https://github.com/sphinx-contrib) ([sphinx-benchmark](https://pypi.org/project/sphinx-benchmark/)), [conda-forge](https://github.com/conda-forge) (feedstock maintainer) |
+| Mentoring | Google Summer of Code 2025 mentor ([project link](https://summerofcode.withgoogle.com/programs/2025/projects/GxfLMOTC)) (NumFOCUS, NetworkX) |
+| Proposal Reviewing | PyCon US 2025 mentor, helping folks with their talk proposals; [PyDelhi](https://github.com/pydelhi/talks/issues) and PyData Global 2024 proposal reviewer |
+| Conferences | SciPy proceedings paper reviewer ([2025](https://github.com/scipy-conference/scipy_proceedings/pull/1102), [2026](https://github.com/scipy-conference/scipy_proceedings/pull/1263)); IndiaFOSS: ["FOSS in Science" devroom](https://fossunited.org/indiafoss/2025/devrooms/science) manager (2025), SciPy India booth co-manager (2026) |
 | Community | Volunteer, on and off, for anything and everything at SciPy India and PyDelhi |
 
 <h2 id="updates">News</h2>
 
 | | |
 |---|---|
-| Nov 2026 | Joined the sphinx-contrib GitHub organization |
+| Nov 2026 | Joined the [sphinx-contrib](https://github.com/sphinx-contrib) GitHub organization |
 | Oct 2026 | Had an interaction session on open-source with high school students at the [Centre for Learning](https://cfl.in/) |
 | Sep 2026 | Conducted a session at the Maintainer Summit and co-managed the SciPy India booth at IndiaFOSS 2026 |
-| Sep 2026 | Reviewed papers for the SciPy 2026 proceedings |
+| Sep 2026 | [Reviewed papers](https://github.com/scipy-conference/scipy_proceedings/pull/1263) for the SciPy 2026 proceedings |
 | Jul 2026 | Conducted an unconference-style session at GSoC Alumni CAMP, New Delhi |
 | Jul-Oct 2026 | Interned at Quansight Labs and released [sphinx-benchmark](https://github.com/Schefflera-Arboricola/sphinx-benchmark) |
 
@@ -85,16 +87,16 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 | | |
 |---|---|
 | Oct 2025 | Spoke at PyHEP 2025 |
-| Sep 2025 | Spoke at IndiaFOSS 2025 and managed its "FOSS in Science" devroom |
+| Sep 2025 | Spoke at IndiaFOSS 2025 and managed its ["FOSS in Science" devroom](https://fossunited.org/indiafoss/2025/devrooms/science) |
 | Sep 2025 | Selected for the HSF-India scientific computing workshop at Panjab University |
 | Aug 2025 | Spoke at EuroSciPy 2025, with financial aid from EuroSciPy and NetworkX |
 | Jul 2025 | Helped restart SciPy India and co-organised its first virtual meetup |
-| Jun 2025 | Joined the Scientific Python GitHub organisation |
-| Jun–Jul 2025 | Reviewed papers for the SciPy 2025 proceedings |
-| May–Aug 2025 | Mentored for Google Summer of Code with NumFOCUS (NetworkX) |
+| Jun 2025 | Joined the [Scientific Python](https://github.com/scientific-python) GitHub organisation |
+| Jun–Jul 2025 | [Reviewed papers](https://github.com/scipy-conference/scipy_proceedings/pull/1102) for the SciPy 2025 proceedings |
+| May–Aug 2025 | [Mentored for Google Summer of Code](https://summerofcode.withgoogle.com/programs/2025/projects/GxfLMOTC) with NumFOCUS (NetworkX) |
 | May 2025 | Spoke at RootConf 2025 |
 | May 2025 | Featured in FOSS United's "Meet the Maintainer" |
-| Mar 2025 | Selected for the DISC Unconference 2025 and contributed to its mentorship guide |
+| Mar 2025 | Participated in the [DISC Unconference 2025](https://numfocus.github.io/disc-unconference-2025/docs/about) |
 | Feb 2025 | Spoke at PyConf Hyderabad, with financial support from the conference |
 | Dec 2024 | Spoke at PyData Global 2024, and at PythonPune as an invited speaker |
 | Nov 2024 | Awarded a NumFOCUS Small Development Grant for scikit-image |

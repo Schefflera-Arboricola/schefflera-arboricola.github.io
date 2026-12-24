@@ -57,8 +57,10 @@ footer { color: var(--soft); font-size: .9rem; padding-top: 56px; padding-bottom
 .buttons a:hover { border-color: var(--green); }
 .buttons .primary { background: var(--green); border-color: var(--green); color: var(--bg); }
 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.cards a { display: flex; flex-direction: column; gap: 4px; padding: 20px; background: var(--tint); border-radius: 12px; color: var(--ink); text-decoration: none; transition: transform .2s; }
-.cards a:hover { transform: translateY(-3px); }
+.cards a { display: flex; flex-direction: column; gap: 4px; padding: 20px; background: var(--tint); border: 1.5px solid transparent; border-radius: 12px; color: var(--ink); text-decoration: none; transition: transform .2s, border-color .2s; }
+.cards a:hover, .cards a:focus-visible { transform: translateY(-3px); border-color: var(--green); }
+/* A visible "Read more" on every card, so it is clear on phones too, where there is no hover */
+.cards a::after { content: "Read more →"; margin-top: auto; padding-top: 8px; font-size: .9rem; font-weight: 600; color: var(--green); }
 .cards strong { font-size: 1.15rem; color: var(--green); }
 .cards small { color: var(--soft); }
 .cards span { font-size: .95rem; line-height: 1.5; }
@@ -142,7 +144,10 @@ footer { color: var(--soft); font-size: .9rem; padding-top: 56px; padding-bottom
 // blogs repo, and .md files point at their pages.
 const repo = (location.pathname.match(/^\/(blogs)\//) || [""])[0].replace(/\/$/, "");
 for (const a of document.querySelectorAll("main a[href]")) {
-  if (a.origin !== location.origin) continue;
+  if (a.origin !== location.origin) {
+    if (a.protocol.startsWith("http")) { a.target = "_blank"; a.rel = "noopener"; } // outside links open in a new tab
+    continue;
+  }
   if (repo && !a.pathname.startsWith(repo + "/")) a.pathname = repo + a.pathname;
   a.pathname = a.pathname.replace(/README\.md$/, "").replace(/\.md$/, ".html");
 }
