@@ -7,9 +7,9 @@ layout: default
 
 # Aditi Juneja
 
-<p class="lead">Hi! I like contributing to scientific open-source projects and designing good and fast softwares.</p>
+<p class="lead">Hi! I like contributing to <b>scientific open-source</b> projects and designing <b>good and fast software</b>.</p>
 
-I've worked on building software infrastructures, parallel graph algorithms, API dispatching, benchmarking, profiling and various other general open-source maintenance and community activities. I'm interested in **scientific software development, open-source, lower-level systems, and wherever else my curiosity takes me** :)
+I've worked on building software infrastructure, parallel graph algorithms, API dispatching, benchmarking, profiling and various other general open-source maintenance and community activities. I'm interested in **scientific software development, open-source, lower-level systems, and wherever else my curiosity takes me** :)
 
 <p class="buttons"><a class="primary" href="blogs/CV.pdf">Resume</a> <a href="https://github.com/Schefflera-Arboricola">GitHub</a> <a href="https://www.linkedin.com/in/aditi-juneja-940838204">LinkedIn</a></p>
 
@@ -23,10 +23,10 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 <h2 id="work">Selected work</h2>
 
 <div class="cards">
-<a href="https://labs.quansight.org/blog/sphinx-benchmark"><small>Quansight Labs, 2026</small><strong>sphinx-benchmark</strong><span>A profiler for Sphinx docs builds. It pointed the Astropy community to a theme fix that cut their docs build from 769 to 245 seconds.</span></a>
-<a href="blogs/scikit-image/Dispatching%28NumFOCUS_SDG_2024_R3%29/final_report.html"><small>NumFOCUS SDG, 2024-2025</small><strong>scikit-image dispatching</strong><span>An entry-point based API dispatch mechanism, designed with maintainers from scikit-image, cuCIM and other projects.</span></a>
-<a href="blogs/networkx/GSoC24/Aditi_Juneja_GSoC_24_final_report.pdf"><small>Google Summer of Code, 2024</small><strong>nx-parallel</strong><span>Configuration, custom chunking and packaging for the parallel NetworkX backend, including its conda-forge feedstock.</span></a>
-<a href="blogs/networkx/IC%28~Outreachy%29/NetworkX-Internship-Working-on-nx-parallel.html"><small>NetworkX Internship, 2024</small><strong>Parallel graph algorithms</strong><span>15 parallel algorithms for nx-parallel, ASV benchmarks, and a study of how chunking affects speedups.</span></a>
+<a href="https://labs.quansight.org/blog/sphinx-benchmark"><small>Quansight Labs, 2026</small><strong>sphinx-benchmark</strong><span>A Sphinx extension that profiles docs builds in two ways: deterministically by recording timings for each event and handler, and by sampling the build via a background daemon thread (Tachyon support coming soon!). It pointed the Astropy community to a theme fix that reduced their docs build time by more than 8 minutes.</span></a>
+<a href="blogs/scikit-image/Dispatching%28NumFOCUS_SDG_2024_R3%29/final_report.html"><small>NumFOCUS SDG, 2024-2025</small><strong>scikit-image dispatching</strong><span>An entry-point based API dispatch mechanism, designed with maintainers from scikit-image, cuCIM, NumPy and other projects.</span></a>
+<a href="blogs/networkx/GSoC24/Aditi_Juneja_GSoC_24_final_report.pdf"><small>Google Summer of Code, 2024</small><strong>nx-parallel</strong><span>Designed a simple interface that lets users seamlessly configure joblib's parallel settings in nx-parallel through either joblib's or NetworkX's config system; added custom chunking, switched packaging to setuptools, released on PyPI and conda-forge, overhauled the project's internal design, and automated developer workflows.</span></a>
+<a href="blogs/networkx/IC%28~Outreachy%29/NetworkX-Internship-Working-on-nx-parallel.html"><small>NetworkX Internship, 2024</small><strong>Parallel graph algorithms</strong><span>Added over 15 parallel graph algorithms for nx-parallel; set up the ASV benchmarks; integrated the entry-point to transfer the backend's metadata to NetworkX; investigated how chunking affects speedups and parallelising generator functions; documented the backend dispatching mechanism in NetworkX.</span></a> 
 </div>
 
 <h2 id="writing">Writing</h2>
@@ -36,7 +36,7 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 - NumFOCUS Small Development Grant (Round 3, 2024) for scikit-image dispatching: [final report](blogs/scikit-image/Dispatching%28NumFOCUS_SDG_2024_R3%29/final_report.html)
 - Google Summer of Code 2024: [final report](blogs/networkx/GSoC24/Aditi_Juneja_GSoC_24_final_report.pdf)
 - Google Summer of Code 2024 blogs, by week: [1–2](blogs/networkx/GSoC24/Week1-2.md), [3–4](blogs/networkx/GSoC24/Week3-4.md), [5–6](blogs/networkx/GSoC24/Week5-6.md), [7–8](blogs/networkx/GSoC24/Week7-8.md), [9–10](blogs/networkx/GSoC24/Week9-10.md), [11–12](blogs/networkx/GSoC24/Week11-12.md), [13–14](blogs/networkx/GSoC24/Week13-14.md), [15–16](blogs/networkx/GSoC24/Week15-16.md)
-- Other Graphs and NetworkX related blogs: [Carving out a path in a garden](https://schefflera-arboricola.github.io/Schefflera-Arboricola/Carving-out-a-path-in-a-garden), [Starting contributing to NetworkX](blogs/networkx/IC%28~Outreachy%29/Starting-Contributing-to-NetworkX.html), [TSP approximation algorithms](blogs/networkx/IC%28~Outreachy%29/TSP-approximation-algorithms.html), [Social Networks summary notes](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Notes/Social%20networks%20summary(pdf).pdf)
+- Other graphs and NetworkX-related blogs: [Carving out a path in a garden](https://schefflera-arboricola.github.io/Schefflera-Arboricola/Carving-out-a-path-in-a-garden), [Starting contributing to NetworkX](blogs/networkx/IC%28~Outreachy%29/Starting-Contributing-to-NetworkX.html), [TSP approximation algorithms](blogs/networkx/IC%28~Outreachy%29/TSP-approximation-algorithms.html), [Social Networks summary notes](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Notes/Social%20networks%20summary(pdf).pdf)
 - [Comics](https://schefflera-arboricola.github.io/Schefflera-Arboricola/comics.html) by me :)
 - Exploratory pieces: [Math-food-play](https://www.behance.net/gallery/165808129/Math-food-play), [Multi-pivot quicksort](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Multi-pivot-Quicksort.ipynb), [Holi simulation](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/Holi_Simulation.ipynb), [Linear Congruential Generator](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Notes/LinearCongruentialGenerator.pdf), [Linear Algebra - SVD](https://github.com/Schefflera-Arboricola/Stuff/blob/main/Projects/LinearAlgebra%20slides.pdf)
 - [DRAFT] Conference Diaries: [EuroSciPy 2025](blogs/conference_diaries/Euroscipy_2025/blog.md), [GSoC Alumni Camp 2026](blogs/conference_diaries/GSoC_Alumni_CAMP_2026/blog.md), [IndiaFOSS 2025](blogs/conference_diaries/IndiaFOSS2025/blog.md), [HSF-India workshop](blogs/conference_diaries/HSF-India-scientific-computing-workshop-Chandigarh-2025/), [PyCon India 2024](blogs/conference_diaries/PyCon_India_2024/blog.md), [PyConf Hyderabad 2025](blogs/conference_diaries/PyConf_Hyderabad_2025/rough_notes.md), [Pint of Science 2026 Notes](blogs/conference_diaries/Pint_of_science_2026/rough_notes.pdf)
@@ -47,18 +47,18 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 
 | | |
 |---|---|
-| IndiaFOSS 2026 Maintainer Summit | Unconference-style session on "Education, "value" and policy in the age of AI" |
-| GSoC Alumni CAMP 2026 | Unconference-style session on "Being the only one" (A safe space for folks from URGs to share and connect) ([blog](blogs/conference_diaries/GSoC_Alumni_CAMP_2026/blog.md))|
+| IndiaFOSS 2026 Maintainer Summit | Conducted an unconference-style session on "Education, 'value' and policy in the age of AI" |
+| GSoC Alumni CAMP 2026 | Conducted an unconference-style session on "Being the only one" (a safe space for folks from URGs to share and connect) ([blog](blogs/conference_diaries/GSoC_Alumni_CAMP_2026/blog.md))|
 | PyHEP 2025 | [Accelerating scientific Python code with dispatching: graphs and arrays](blogs/archive/PyHEP_2025-Accelerating_scientific_Python_code_with_dispatching_Graphs_and_Arrays.pdf) |
 | IndiaFOSS 2025 | [FOSS in Science devroom](https://fossunited.org/indiafoss/2025/devrooms/science) - [Lightning talk](blogs/archive/IndiaFOSS_2025_FOSS_in_Science_API_Dispatching.pdf) |
 | EuroSciPy 2025 | [Understanding dispatching approaches in the scientific Python ecosystem](blogs/archive/EuroSciPy2025_Understanding_Dispatching_Approaches_in_the_Scientific_Python_Ecosystem-by_Sebastian_berg_n_Aditi_juneja.pdf) (co-speaker: Sebastian Berg) + **secured Financial Aid** |
 | RootConf 2025 | [Lightning talk](blogs/archive/RootConf_2025_API_Dispatching_Aditi_Juneja.pdf ) |
-| DISC Unconference 2025 | Selected for the [Diversity and Inclusion in Scientific Computing (DISC) Unconference](https://numfocus.github.io/disc-unconference-2025/docs/about); contributed towards "[Creating an Open Mentorship Initiative](https://numfocus.github.io/disc-unconference-2025-projects/en/creating_an_open_mentorship_initiative.html)" project |
+| DISC Unconference 2025 | Participated in the [Diversity and Inclusion in Scientific Computing (DISC) Unconference](https://numfocus.github.io/disc-unconference-2025/docs/about); contributed to the "[Creating an Open Mentorship Initiative](https://numfocus.github.io/disc-unconference-2025-projects/en/creating_an_open_mentorship_initiative.html)" project |
 | PyConf Hyderabad 2025 | [Understanding API dispatching](blogs/archive/Pyconf_Hyderabad_2025_API_Dispatching_Aditi_Juneja.pdf) |
 | PyData Global 2024 | [Understanding API dispatching implemented in NetworkX](blogs/archive/PyDataGlobal2024_talk.pdf) |
 | PythonPune, Dec 2024 | [Invited talk](blogs/archive/PythonPune_December2024_Meetup.pdf) |
-| PyCon India 2024 | [Lightning talk](blogs/archive/PyCon_India_2024_lightening_talk_aditi_juneja.pdf) and NetworkX sprint |
-| EuroSciPy 2024 | [Understanding NetworkX's API Dispatching with a parallel backend](blogs/archive/EuroSciPy2024_talk.pdf) (co-speaker: Erik Welch) + **secured Financial Aid** |
+| PyCon India 2024 | [Lightning talk](blogs/archive/PyCon_India_2024_lightening_talk_aditi_juneja.pdf) and led the NetworkX sprints |
+| EuroSciPy 2024 | Talk on ["Understanding NetworkX's API Dispatching with a parallel backend"](blogs/archive/EuroSciPy2024_talk.pdf) (co-speaker: Erik Welch) + Maintainer track session on ["Dispatching, Backend Selection, and Compatibility APIs"](https://pretalx.com/euroscipy-2024/talk/8MXPRW/) (co-speakers: lots of really smart people!) + **secured Financial Aid** |
 | SciPy 2024 | [Poster: parallel graph algorithms](blogs/archive/scipy2024_poster.png) |
 
 <h2 id="volunteering">Volunteering</h2>
@@ -66,7 +66,7 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 | | |
 |---|---|
 | Open-source | [NetworkX](https://github.com/networkx/networkx) (Maintainer), [Scientific Python](https://github.com/scientific-python) (dispatching team), [sphinx-contrib](https://github.com/sphinx-contrib) ([sphinx-benchmark](https://pypi.org/project/sphinx-benchmark/)), [conda-forge](https://github.com/conda-forge) (feedstock maintainer) |
-| Mentoring | Google Summer of Code 2025 mentor ([project link](https://summerofcode.withgoogle.com/programs/2025/projects/GxfLMOTC)) (NumFOCUS, NetworkX) |
+| Mentoring | Google Summer of Code 2025 mentor for NumFOCUS (NetworkX) ([project link](https://summerofcode.withgoogle.com/programs/2025/projects/GxfLMOTC)) |
 | Proposal Reviewing | PyCon US 2025 mentor, helping folks with their talk proposals; [PyDelhi](https://github.com/pydelhi/talks/issues) and PyData Global 2024 proposal reviewer |
 | Conferences | SciPy proceedings paper reviewer ([2025](https://github.com/scipy-conference/scipy_proceedings/pull/1102), [2026](https://github.com/scipy-conference/scipy_proceedings/pull/1263)); IndiaFOSS: ["FOSS in Science" devroom](https://fossunited.org/indiafoss/2025/devrooms/science) manager (2025), SciPy India booth co-manager (2026) |
 | Community | Volunteer, on and off, for anything and everything at SciPy India and PyDelhi |
@@ -76,7 +76,7 @@ I've worked on building software infrastructures, parallel graph algorithms, API
 | | |
 |---|---|
 | Nov 2026 | Joined the [sphinx-contrib](https://github.com/sphinx-contrib) GitHub organization |
-| Oct 2026 | Had an interaction session on open-source with high school students at the [Centre for Learning](https://cfl.in/) |
+| Oct 2026 | Invited to have an interaction session on open-source with high school students at the [Centre for Learning](https://cfl.in/) |
 | Sep 2026 | Conducted a session at the Maintainer Summit and co-managed the SciPy India booth at IndiaFOSS 2026 |
 | Sep 2026 | [Reviewed papers](https://github.com/scipy-conference/scipy_proceedings/pull/1263) for the SciPy 2026 proceedings |
 | Jul 2026 | Conducted an unconference-style session at GSoC Alumni CAMP, New Delhi |
