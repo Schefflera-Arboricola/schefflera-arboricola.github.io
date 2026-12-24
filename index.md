@@ -24,7 +24,7 @@ I've worked on building software infrastructure, parallel graph algorithms, API 
 
 <div class="cards">
 <a href="https://labs.quansight.org/blog/sphinx-benchmark"><small>Quansight Labs, 2026</small><strong>sphinx-benchmark</strong><span>A Sphinx extension that profiles docs builds in two ways: deterministically by recording timings for each event and handler, and by sampling the build via a background daemon thread (Tachyon support coming soon!). It pointed the Astropy community to a theme fix that reduced their docs build time by more than 8 minutes.</span></a>
-<a href="blogs/scikit-image/Dispatching%28NumFOCUS_SDG_2024_R3%29/final_report.html"><small>NumFOCUS SDG, 2024-2025</small><strong>scikit-image dispatching</strong><span>An entry-point based API dispatch mechanism, designed with maintainers from scikit-image, cuCIM, NumPy and other projects.</span></a>
+<a href="blogs/scikit-image/Dispatching%28NumFOCUS_SDG_2024_R3%29/final_report.html"><small>NumFOCUS SDG, 2024-2025</small><strong>scikit-image dispatching</strong><span>An entry-point based API dispatch mechanism for arrays, designed with maintainers from scikit-image, cuCIM, NumPy and other projects; along with activities related to community coordination, and general maintenance contributions to the scikit-image project.</span></a>
 <a href="blogs/networkx/GSoC24/Aditi_Juneja_GSoC_24_final_report.pdf"><small>Google Summer of Code, 2024</small><strong>nx-parallel</strong><span>Designed a simple interface that lets users seamlessly configure joblib's parallel settings in nx-parallel through either joblib's or NetworkX's config system; added custom chunking, switched packaging to setuptools, released on PyPI and conda-forge, overhauled the project's internal design, and automated developer workflows.</span></a>
 <a href="blogs/networkx/IC%28~Outreachy%29/NetworkX-Internship-Working-on-nx-parallel.html"><small>NetworkX Internship, 2024</small><strong>Parallel graph algorithms</strong><span>Added over 15 parallel graph algorithms for nx-parallel; set up the ASV benchmarks; integrated the entry-point to transfer the backend's metadata to NetworkX; investigated how chunking affects speedups and parallelising generator functions; documented the backend dispatching mechanism in NetworkX.</span></a> 
 </div>
@@ -67,9 +67,9 @@ I've worked on building software infrastructure, parallel graph algorithms, API 
 |---|---|
 | Open-source | [NetworkX](https://github.com/networkx/networkx) (Maintainer), [Scientific Python](https://github.com/scientific-python) (dispatching team), [sphinx-contrib](https://github.com/sphinx-contrib) ([sphinx-benchmark](https://pypi.org/project/sphinx-benchmark/)), [conda-forge](https://github.com/conda-forge) (feedstock maintainer) |
 | Mentoring | Google Summer of Code 2025 mentor for NumFOCUS (NetworkX) ([project link](https://summerofcode.withgoogle.com/programs/2025/projects/GxfLMOTC)) |
-| Proposal Reviewing | PyCon US 2025 mentor, helping folks with their talk proposals; [PyDelhi](https://github.com/pydelhi/talks/issues) and PyData Global 2024 proposal reviewer |
 | Conferences | SciPy proceedings paper reviewer ([2025](https://github.com/scipy-conference/scipy_proceedings/pull/1102), [2026](https://github.com/scipy-conference/scipy_proceedings/pull/1263)); IndiaFOSS: ["FOSS in Science" devroom](https://fossunited.org/indiafoss/2025/devrooms/science) manager (2025), SciPy India booth co-manager (2026) |
 | Community | Volunteer, on and off, for anything and everything at SciPy India and PyDelhi |
+| Proposal Reviewing | PyCon US 2025 mentor, helping folks with their talk proposals; [PyDelhi](https://github.com/pydelhi/talks/issues) and PyData Global 2024 proposal reviewer |
 
 <h2 id="updates">News</h2>
 
